@@ -11,6 +11,7 @@
 - [Automated Order Execution](#Automation)
 - [Conventions & Rules](#Conventions-rules)
 - [Education](#Education)
+- [RADAR](#RADAR)
 - [Other Resources](#Other-Resources)
 - [Contributing](#Contributing)
 
@@ -156,6 +157,13 @@ Need to automate your Pine script for real order execution?
 - [FAQ](https://www.pinecoders.com/faq_and_code/) - *A powerful, curated list of frequently asked questions. Bookmark this.*
 - [What is Repainting?](https://www.tradingview.com/pine-script-docs/en/v5/concepts/Repainting.html) - *It's not fun. You should learn about it.*
 
+
+
+<a name="RADAR" />
+
+## RADAR
+ - [Bart Slodyczka](https://www.youtube.com/@BartSlodyczka) - *YouTube channel on building practical AI agents, Claude Code, local models and automation.*
+ - [Bart Explains Local AI](https://www.youtube.com/@bartexplainslocalai) - *YouTube channel on running local AI models at home.*
 
 
 <a name="Other-Resources" />
